@@ -1,0 +1,14 @@
+limpa.py
+testeCPU_RAM.py
+allProces.py
+pdana/
+pdana-analises/
+pdana-bruto/
+testado/
+tsetes-tcc/
+backup/
+analises-ia/
+categoria10/
+ia-features/
+.env/
+.venv/
